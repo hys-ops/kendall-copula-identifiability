@@ -16,6 +16,12 @@
 </style>
 <style id="paper-older-diagram">.eq-older-row{display:grid;grid-template-columns:minmax(0,1fr) clamp(1.2rem,5.3vw,2rem) minmax(0,1fr);align-items:stretch;margin:.7rem 0}.eq-older-cell{min-width:0;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;padding:.6rem .3rem;text-align:center;background:#fdfcf8;color:#252722;border:1px solid #b7bbae;font:400 clamp(1rem,3.4vw,1.35rem)/1.42 Georgia,serif;overflow-wrap:anywhere}.eq-older-name{display:block;color:#3e5142;font:650 .67rem/1.25 system-ui,sans-serif;margin-bottom:.35rem}.eq-older-symbol{align-self:center;justify-self:center;font:400 1.35rem/1 Georgia,serif}.eq-older-cell sup{display:inline;line-height:0}.eq-older-cell>span:last-child:not(.eq-older-name){display:inline}</style>
 <link rel="stylesheet" href="https://ai-proof-research.noblemink64.chatgpt.site/paper-cards.css"><script defer src="https://ai-proof-research.noblemink64.chatgpt.site/paper-catalog.js"></script><script defer src="https://ai-proof-research.noblemink64.chatgpt.site/paper-cards.js"></script>
+<style id="research-context-style">
+.research-trail{display:flex;align-items:baseline;flex-wrap:wrap;gap:.18rem .46rem;margin:0 0 .65rem;padding:0;font:500 .83rem/1.65 system-ui,sans-serif;letter-spacing:normal;text-align:left;text-transform:none;color:inherit}
+.research-trail a{display:inline;color:inherit;text-decoration:underline;text-underline-offset:.17em;background:transparent;border:0;padding:0;font:inherit}
+.research-trail .trail-divider{opacity:.62}.research-trail [aria-current=page]{font-weight:650}
+.paper-result-line{max-inline-size:66ch;margin:.6rem 0 1.05rem;font:500 clamp(1rem,2.8vw,1.19rem)/1.55 system-ui,sans-serif;text-wrap:pretty}
+</style>
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
@@ -24,7 +30,8 @@
 <section class="hero" aria-labelledby="title">
   <div>
     <span class="label">24 November 2026 · Anonymous manuscript</span>
-    <h1 id="title">Kendall distributions identify Archimedean copulas in every finite dimension</h1>
+    <nav class="research-trail" aria-label="Research path"><a href="https://ai-proof-research.noblemink64.chatgpt.site/#index">Research index</a><span class="trail-divider" aria-hidden="true">/</span><a href="https://ai-proof-research.noblemink64.chatgpt.site/#probability">Probability, statistics &amp; finance</a><span class="trail-divider" aria-hidden="true">/</span><span aria-current="page">Kendall identifiability</span></nav>
+<h1 id="title">Kendall distributions identify Archimedean copulas in every finite dimension</h1>
     <p class="lead">For each fixed dimension <var>d</var> ≥ 2, the population distribution of <var>C</var>(<var>U</var>), where <var>U</var> has distribution function <var>C</var>, uniquely determines the Archimedean copula <var>C</var>.</p>
     <div class="links"><a class="button primary" href="artifacts/kendall-identification.pdf">Read the paper · 5-page PDF</a><a class="button" href="artifacts/kendall-source-and-lean.zip">Reproduce the proof · ZIP</a></div>
   </div>
