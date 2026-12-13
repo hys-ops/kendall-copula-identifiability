@@ -14,6 +14,7 @@
 @media print{.mast nav,.skip,.links{display:none}.hero{padding:1rem 0}.section{padding:.85rem 0}.theorem,.snippet{background:#fff;color:#152121}.theorem p,.theorem .label{color:#152121}}
 .journey{list-style:none;padding:0;margin:1.15rem 0 .4rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.72rem}.journey li{min-width:0;background:#fffefd;border:1px solid var(--rule);border-radius:.3rem;padding:.85rem}.journey .inspiration{background:var(--pale);border-style:dashed}.journey p{color:var(--soft);font-size:.91rem}@media(max-width:730px){.journey{grid-template-columns:1fr}}
 </style>
+<style id="paper-older-diagram">.eq-older-row{display:grid;grid-template-columns:minmax(0,1fr) clamp(1.2rem,5.3vw,2rem) minmax(0,1fr);align-items:stretch;margin:.7rem 0}.eq-older-cell{min-width:0;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;padding:.6rem .3rem;text-align:center;background:#fdfcf8;color:#252722;border:1px solid #b7bbae;font:400 clamp(1rem,3.4vw,1.35rem)/1.42 Georgia,serif;overflow-wrap:anywhere}.eq-older-name{display:block;color:#3e5142;font:650 .67rem/1.25 system-ui,sans-serif;margin-bottom:.35rem}.eq-older-symbol{align-self:center;justify-self:center;font:400 1.35rem/1 Georgia,serif}.eq-older-cell sup{display:inline;line-height:0}.eq-older-cell>span:last-child:not(.eq-older-name){display:inline}</style>
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
@@ -27,7 +28,7 @@
     <div class="links"><a class="button primary" href="artifacts/kendall-identification.pdf">Read the paper · 5-page PDF</a><a class="button" href="artifacts/kendall-source-and-lean.zip">Reproduce the proof · ZIP</a></div>
   </div>
   <aside class="theorem" aria-labelledby="statement"><span class="label" id="statement">Main theorem · fixed d ≥ 2</span>
-    <p class="display">Law of C₁(U₁) = law of C₂(U₂)<br> ⇒ C₁ = C₂ on [0, 1]<sup>d</sup></p>
+    <div class="eq-older-row"><div class="eq-older-cell"><span class="eq-older-name">Same observed law</span>Law of C₁(U₁) = law of C₂(U₂)</div><span class="eq-older-symbol" aria-label="implies">⇒</span><div class="eq-older-cell"><span class="eq-older-name">Same copula</span><span>C₁ = C₂ on [0, 1]<sup>d</sup></span></div></div>
     <p>Their generators satisfy ψ₂(<var>r</var>) = ψ₁(<var>cr</var>) for a constant <var>c</var> &gt; 0 and every <var>r</var> ≥ 0. This rescaling leaves the copula unchanged.</p>
   </aside>
 </section>
